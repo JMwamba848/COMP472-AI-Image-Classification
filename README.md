@@ -1,1 +1,0 @@
-# COMP472-AI-Image-Classification
